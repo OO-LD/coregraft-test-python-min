@@ -1,0 +1,15 @@
+# Managed by copier / make init; refreshed on every update. Do not edit.
+_commit: v0.9.1
+_src_path: https://github.com/OO-LD/coregraft
+benchmarks: false
+citation: false
+codecov: false
+description: TEST RUN 1 (R1)
+devcontainer: false
+dockerfile: false
+license: mit
+owner: OO-LD
+package_name: coregraft_test_python_min
+profile: python
+project_name: coregraft-test-python-min
+pypi_publish: false
